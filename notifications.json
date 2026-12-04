@@ -493,13 +493,5 @@
     "push_id": "6ffbe46e-9fdc-4536-b440-c5891c3f6958",
     "expires_at": "2026-11-21T19:00:00-06:00",
     "scheduled_for": "2026-11-20T19:00:00-06:00"
-  },
-  {
-    "id": "28a9d810-ed95-4a9a-8294-ef7d6da0af5b",
-    "title": "Ebenezer AG — Push Notification Test",
-    "body": "This is a test notification from the Ebenezer AG Church App. No action is needed.",
-    "sent_at": "2026-11-20T09:27:30.970926-06:00",
-    "push_id": "496d558a-60d6-4ef0-87b7-f0bc443dc04a",
-    "expires_at": null
   }
 ]

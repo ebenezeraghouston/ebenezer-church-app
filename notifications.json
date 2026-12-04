@@ -394,50 +394,5 @@
     "push_id": "7c95ac9c-7be6-48c5-b7ae-8b9d8210d93a",
     "expires_at": "2026-11-23T14:00:00-06:00",
     "scheduled_for": "2026-11-22T14:00:00-06:00"
-  },
-  {
-    "id": "12109e60-104b-30d1-995f-62a79ff22d56",
-    "title": "Starting in 23 hours: Malayalam Sunday School",
-    "body": "9:15 AM Houston time · Sunday School at church.",
-    "sent_at": "2026-11-20T10:39:33.315163-06:00",
-    "push_id": "3e66d5e4-1bfc-4aab-80d1-3f563e4d7669",
-    "expires_at": "2026-11-22T09:15:00-06:00",
-    "scheduled_for": "2026-11-21T10:15:00-06:00"
-  },
-  {
-    "id": "7923fbde-9130-37d0-82ff-b69132265bc3",
-    "title": "Starting in 20 hours: Youth Meeting",
-    "body": "Sat, Nov 21 at 7:00 PM Houston time · At church · Contact Albin for programs",
-    "sent_at": "2026-11-20T10:39:33.315163-06:00",
-    "push_id": "86eaa287-23d7-4781-80c6-c1ce1d897ac2",
-    "expires_at": "2026-11-21T19:00:00-06:00",
-    "scheduled_for": "2026-11-20T23:00:00-06:00"
-  },
-  {
-    "id": "f766fe7f-4e33-3582-a260-2db9e9d6f033",
-    "title": "Starting in 21 hours: Youth Meeting",
-    "body": "Sat, Nov 21 at 7:00 PM Houston time · At church · Contact Albin for programs",
-    "sent_at": "2026-11-20T10:39:33.315163-06:00",
-    "push_id": "82e8a0fe-3200-40a0-8585-eaf8b2b6af47",
-    "expires_at": "2026-11-21T19:00:00-06:00",
-    "scheduled_for": "2026-11-20T22:00:00-06:00"
-  },
-  {
-    "id": "74467493-878b-3548-9b65-6b9040a0de1f",
-    "title": "Starting in 22 hours: Youth Meeting",
-    "body": "Sat, Nov 21 at 7:00 PM Houston time · At church · Contact Albin for programs",
-    "sent_at": "2026-11-20T10:39:33.315163-06:00",
-    "push_id": "10a6d5db-cb08-4b04-a40a-7f41326e30c4",
-    "expires_at": "2026-11-21T19:00:00-06:00",
-    "scheduled_for": "2026-11-20T21:00:00-06:00"
-  },
-  {
-    "id": "46abcfcb-1315-3c75-a902-6173757be30a",
-    "title": "Starting in 23 hours: Youth Meeting",
-    "body": "Sat, Nov 21 at 7:00 PM Houston time · At church · Contact Albin for programs",
-    "sent_at": "2026-11-20T10:39:33.315163-06:00",
-    "push_id": "ff11c935-4502-49df-a083-fc724a0589cd",
-    "expires_at": "2026-11-21T19:00:00-06:00",
-    "scheduled_for": "2026-11-20T20:00:00-06:00"
   }
 ]

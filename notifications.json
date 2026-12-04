@@ -439,59 +439,5 @@
     "push_id": "ff11c935-4502-49df-a083-fc724a0589cd",
     "expires_at": "2026-11-21T19:00:00-06:00",
     "scheduled_for": "2026-11-20T20:00:00-06:00"
-  },
-  {
-    "id": "48b851c1-9320-3b59-99c5-73883f5ea3a7",
-    "title": "Tomorrow: English Worship Service",
-    "body": "10:00 AM Houston time · Sunday worship at church.",
-    "sent_at": "2026-11-20T09:37:34.235645-06:00",
-    "push_id": "8dcfa1a1-08e2-4db4-a714-795ad6d8cd51",
-    "expires_at": "2026-11-22T10:00:00-06:00",
-    "scheduled_for": "2026-11-21T10:00:00-06:00"
-  },
-  {
-    "id": "dc051326-9ed3-3b13-b781-658a5f338052",
-    "title": "Tomorrow: Malayalam Sunday School",
-    "body": "9:15 AM Houston time · Sunday School at church.",
-    "sent_at": "2026-11-20T09:37:34.235645-06:00",
-    "push_id": "97438acd-4aa7-43e5-aa24-e8f13b365803",
-    "expires_at": "2026-11-22T09:15:00-06:00",
-    "scheduled_for": "2026-11-21T09:15:00-06:00"
-  },
-  {
-    "id": "356b9656-1c04-39e6-9576-9aeaeb62ca6a",
-    "title": "Starting in 30 minutes: Friday Fasting Prayer (Zoom)",
-    "body": "10:00 AM Houston time · Join the weekly fasting prayer on Zoom.",
-    "sent_at": "2026-11-20T09:37:34.235645-06:00",
-    "push_id": "26a061a2-7062-4999-845e-6ca8c81521d1",
-    "expires_at": "2026-11-20T10:00:00-06:00",
-    "scheduled_for": null
-  },
-  {
-    "id": "bd9de0b6-f213-3e2a-831f-df85dc46724d",
-    "title": "Starting in 1 hour: Friday Fasting Prayer (Zoom)",
-    "body": "10:00 AM Houston time · Join the weekly fasting prayer on Zoom.",
-    "sent_at": "2026-11-20T09:37:34.235645-06:00",
-    "push_id": "db8e9de6-4149-41ea-b9a8-410e2d2d0e69",
-    "expires_at": "2026-11-20T10:00:00-06:00",
-    "scheduled_for": null
-  },
-  {
-    "id": "612b14c3-40ca-51dd-b83e-715e282d8659",
-    "title": "Friday Fasting Prayer (Zoom) Has Started!",
-    "body": "The service or event has started. Join us now! Join the weekly fasting prayer on Zoom.",
-    "sent_at": "2026-11-20T09:37:34.235645-06:00",
-    "push_id": "354bcb7b-874d-4457-8231-792e24240424",
-    "expires_at": "2026-11-20T11:00:00-06:00",
-    "scheduled_for": "2026-11-20T10:00:00-06:00"
-  },
-  {
-    "id": "504d36cb-1e40-3822-85c9-e438dad659ce",
-    "title": "Tomorrow: Youth Meeting",
-    "body": "Sat, Nov 21 at 7:00 PM Houston time · At church · Contact Albin for programs",
-    "sent_at": "2026-11-20T09:37:34.235645-06:00",
-    "push_id": "6ffbe46e-9fdc-4536-b440-c5891c3f6958",
-    "expires_at": "2026-11-21T19:00:00-06:00",
-    "scheduled_for": "2026-11-20T19:00:00-06:00"
   }
 ]

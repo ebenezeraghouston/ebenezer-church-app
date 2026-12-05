@@ -349,14 +349,5 @@
     "push_id": "912dec94-64e8-4439-b1bc-b0742ca307cc",
     "expires_at": "2026-11-22T14:00:00-06:00",
     "scheduled_for": "2026-11-21T18:00:00-06:00"
-  },
-  {
-    "id": "140d65a9-38c8-5e78-8220-c8b18df24939",
-    "title": "Today: Youth Meeting at 7 PM",
-    "body": "Saturday, November 21 at 7:00 PM Houston time · At church · Contact Albin for programs.",
-    "sent_at": "2026-11-21T09:28:24.168374-06:00",
-    "push_id": "ecf8f1bb-9550-4821-b094-79ec16e903fc",
-    "expires_at": "2026-11-21T19:00:00-06:00",
-    "scheduled_for": "2026-11-21T10:00:00-06:00"
   }
 ]

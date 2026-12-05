@@ -376,14 +376,5 @@
     "push_id": "98a87268-414b-4bb1-b282-9de24f8f4ae7",
     "expires_at": "2026-11-23T14:00:00-06:00",
     "scheduled_for": "2026-11-22T18:00:00-06:00"
-  },
-  {
-    "id": "9fb5fd7a-900f-3985-b76c-dbc9413431bc",
-    "title": "Starting in 21 hours: Women's Zoom Prayer",
-    "body": "2:00 PM Houston time · Join the weekly Zoom prayer meeting.",
-    "sent_at": "2026-11-21T05:09:54.305286-06:00",
-    "push_id": "644ffa37-8b8f-4aa6-a34f-1f6db2eacd5b",
-    "expires_at": "2026-11-23T14:00:00-06:00",
-    "scheduled_for": "2026-11-22T17:00:00-06:00"
   }
 ]

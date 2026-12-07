@@ -61,15 +61,13 @@
     ]
   },
   {
-    "id": "womens-fellowship-2026-12-12",
-    "date": "2026-12-12",
+    "id": "womens-fellowship-2026-12-19",
+    "date": "2026-12-19",
     "title": "Women’s Meeting",
-    "time": "4:00 PM",
     "note": "At church",
-    "details": "Women’s Meeting on Saturday, December 12, 2026 at 4:00 PM at Ebenezer Assembly of God.",
+    "details": "Women’s Meeting on Saturday, December 19, 2026 at Ebenezer Assembly of God. Time will be announced.",
     "location": "Ebenezer Assembly of God, 3350 Fuqua St, Houston, TX 77047",
-    "start_local": "2026-12-12T16:00:00",
-    "flyer": "flyers/womens-meeting-dec12.png"
+    "reminders": false
   },
   {
     "id": "christmas-outreach-2026-12-20",

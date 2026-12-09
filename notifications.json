@@ -241,14 +241,5 @@
     "push_id": "660e1560-7cfa-4ab5-a652-03487927e5db",
     "expires_at": "2026-11-28T10:00:00-06:00",
     "scheduled_for": "2026-11-27T10:00:00-06:00"
-  },
-  {
-    "id": "123e2bb4-78fe-36f8-b00c-cd8fd8c1f5c5",
-    "title": "Starting now: Thanksgiving Gathering",
-    "body": "Wed, Nov 25 at 7:30 PM Houston time · FOOD SIGN-UP: Please sign up to bring a dish! GIFT EXCHANGE: Bring a gift ($25 maximum). Tap for the food sign-up link and details.",
-    "sent_at": "2026-11-25T09:41:33.032495-06:00",
-    "push_id": "a3284d6f-ad71-4b5b-b9c7-adf2d2a2fa20",
-    "expires_at": "2026-11-25T20:30:00-06:00",
-    "scheduled_for": "2026-11-25T19:30:00-06:00"
   }
 ]

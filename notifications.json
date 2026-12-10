@@ -241,14 +241,5 @@
     "push_id": "e6830043-c740-4b9a-bb9d-71193ee1eb43",
     "expires_at": "2026-11-28T19:00:00-06:00",
     "scheduled_for": "2026-11-27T19:00:00-06:00"
-  },
-  {
-    "id": "38a6b074-c297-35d3-8cfd-a957303ec772",
-    "title": "Tomorrow: Fasting Prayer",
-    "body": "Sat, Nov 28 at 10:00 AM Houston time · All services at church",
-    "sent_at": "2026-11-25T22:54:17.060351-06:00",
-    "push_id": "660e1560-7cfa-4ab5-a652-03487927e5db",
-    "expires_at": "2026-11-28T10:00:00-06:00",
-    "scheduled_for": "2026-11-27T10:00:00-06:00"
   }
 ]

@@ -214,23 +214,5 @@
     "push_id": "461a3abd-3c2c-4d32-a094-66c4772703e3",
     "expires_at": "2026-11-28T10:00:00-06:00",
     "scheduled_for": "2026-11-28T09:00:00-06:00"
-  },
-  {
-    "id": "a42747b6-2df9-3747-b605-16518164231c",
-    "title": "In one hour: Fasting Prayer",
-    "body": "Fri, Nov 27 at 7:00 PM Houston time · All services at church",
-    "sent_at": "2026-11-26T14:35:05.850223-06:00",
-    "push_id": "cb937f1b-963a-49d5-a095-18e7b9ca6683",
-    "expires_at": "2026-11-27T19:00:00-06:00",
-    "scheduled_for": "2026-11-27T18:00:00-06:00"
-  },
-  {
-    "id": "9359112a-d25f-3d04-87e7-78764bc74785",
-    "title": "In one hour: Fasting Prayer",
-    "body": "Fri, Nov 27 at 10:00 AM Houston time · All services at church",
-    "sent_at": "2026-11-26T14:35:05.850223-06:00",
-    "push_id": "979ab33c-4821-4f25-8070-398fd75c51cf",
-    "expires_at": "2026-11-27T10:00:00-06:00",
-    "scheduled_for": "2026-11-27T09:00:00-06:00"
   }
 ]

@@ -160,14 +160,5 @@
     "push_id": "e3dd0df4-66bb-4824-a09f-a30d847065e8",
     "expires_at": "2026-12-02T14:00:00-06:00",
     "scheduled_for": "2026-12-02T13:00:00-06:00"
-  },
-  {
-    "id": "3d377c84-1354-55cb-8bb7-236aa0e1aaa5",
-    "title": "Today: Women's Zoom Prayer at 2:00 PM",
-    "body": "Join the Zoom prayer meeting today at 2:00 PM Houston time.",
-    "sent_at": "2026-11-30T01:54:57.320768-06:00",
-    "push_id": "c48fe458-7fa6-4dc7-9e75-405f1f3cd153",
-    "expires_at": "2026-12-01T14:00:00-06:00",
-    "scheduled_for": "2026-12-01T13:00:00-06:00"
   }
 ]

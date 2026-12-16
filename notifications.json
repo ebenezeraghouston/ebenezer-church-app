@@ -1,5 +1,14 @@
 [
   {
+    "id": "11e6c5ae-de63-568d-b8aa-4fe01c53e681",
+    "title": "Today: Women's Zoom Prayer at 2:00 PM",
+    "body": "Join the Zoom prayer meeting today at 2:00 PM Houston time.",
+    "sent_at": "2026-12-16T01:31:34.909627-06:00",
+    "push_id": "976d7138-8921-416b-a761-826d238898f4",
+    "expires_at": "2026-12-17T14:00:00-06:00",
+    "scheduled_for": "2026-12-17T13:00:00-06:00"
+  },
+  {
     "id": "5d13d219-2c7c-372f-81a2-3001caa840e3",
     "title": "Tomorrow: Friday Fasting Prayer (Zoom)",
     "body": "10:00 AM Houston time · Join the weekly fasting prayer on Zoom.",
@@ -151,23 +160,5 @@
     "push_id": "f72c6cf8-f4bc-4b23-a166-65b614420145",
     "expires_at": "2026-12-04T10:00:00-06:00",
     "scheduled_for": "2026-12-04T09:00:00-06:00"
-  },
-  {
-    "id": "f647842d-d6eb-3ed3-9987-5f144b0ca039",
-    "title": "Tomorrow: Friday Fasting Prayer (Zoom)",
-    "body": "10:00 AM Houston time · Join the weekly fasting prayer on Zoom.",
-    "sent_at": "2026-12-02T01:23:31.494252-06:00",
-    "push_id": "9fd25b76-e9d0-4025-b488-03ec0e014278",
-    "expires_at": "2026-12-04T10:00:00-06:00",
-    "scheduled_for": "2026-12-03T10:00:00-06:00"
-  },
-  {
-    "id": "097f1600-9f6b-5032-9766-aae8151b53f6",
-    "title": "Today: Women's Zoom Prayer at 2:00 PM",
-    "body": "Join the Zoom prayer meeting today at 2:00 PM Houston time.",
-    "sent_at": "2026-12-02T01:23:31.494252-06:00",
-    "push_id": "b72de439-26ec-4485-8829-64a97ba83d17",
-    "expires_at": "2026-12-03T14:00:00-06:00",
-    "scheduled_for": "2026-12-03T13:00:00-06:00"
   }
 ]

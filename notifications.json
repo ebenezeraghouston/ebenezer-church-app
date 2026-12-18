@@ -151,14 +151,5 @@
     "push_id": "efcc8bf0-23b3-4b31-9876-eb868ee0a06d",
     "expires_at": "2026-12-06T14:00:00-06:00",
     "scheduled_for": "2026-12-05T18:00:00-06:00"
-  },
-  {
-    "id": "ae761ff9-6d00-31f1-b1d8-6cee738d04b6",
-    "title": "Tomorrow: Combined AG Fellowship",
-    "body": "Sun, Dec 6 at 9:00 AM Houston time · At church",
-    "sent_at": "2026-12-03T21:23:41.578515-06:00",
-    "push_id": "b61e320d-cefd-4be9-b8f0-32a2b490b7b5",
-    "expires_at": "2026-12-06T09:00:00-06:00",
-    "scheduled_for": "2026-12-05T09:00:00-06:00"
   }
 ]

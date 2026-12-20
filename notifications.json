@@ -1,5 +1,14 @@
 [
   {
+    "id": "37a3b260-2fec-5d5f-8e6d-ff7c42e9730f",
+    "title": "Today: Women's Zoom Prayer at 2:00 PM",
+    "body": "Join the Zoom prayer meeting today at 2:00 PM Houston time.",
+    "sent_at": "2026-12-20T05:12:29.265191-06:00",
+    "push_id": "497bc5f0-1ff4-4b1b-87e8-25e6ef62383b",
+    "expires_at": "2026-12-21T14:00:00-06:00",
+    "scheduled_for": "2026-12-21T13:00:00-06:00"
+  },
+  {
     "id": "4b6629b6-a67e-5ff2-a844-c9b28466a8e4",
     "title": "Today: Ebenezer AG Sunday Services",
     "body": "Malayalam Sunday School 9:15 AM; English Worship 10:00 AM; English Sunday School 11:00 AM; Malayalam Worship 11:00 AM; Spanish Service 2:00 PM. All times Houston local.",
@@ -133,14 +142,5 @@
     "push_id": "7d106af8-e174-43c7-92db-f08833e463dc",
     "expires_at": "2026-12-08T14:00:00-06:00",
     "scheduled_for": "2026-12-08T13:00:00-06:00"
-  },
-  {
-    "id": "500c9e2e-fd03-5eb8-a13d-c6e9c26f9951",
-    "title": "Today: Women's Zoom Prayer at 2:00 PM",
-    "body": "Join the Zoom prayer meeting today at 2:00 PM Houston time.",
-    "sent_at": "2026-12-06T02:02:14.508867-06:00",
-    "push_id": "0170aaf5-1029-4ca3-9569-da7f622ac49b",
-    "expires_at": "2026-12-07T14:00:00-06:00",
-    "scheduled_for": "2026-12-07T13:00:00-06:00"
   }
 ]

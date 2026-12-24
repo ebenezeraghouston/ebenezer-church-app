@@ -1,5 +1,14 @@
 [
   {
+    "id": "74c0ba30-87ec-3d75-a133-bedc5e135259",
+    "title": "In one hour: Friday Fasting Prayer (Zoom)",
+    "body": "10:00 AM Houston time · Join the weekly fasting prayer on Zoom.",
+    "sent_at": "2026-12-24T01:22:38.242002-06:00",
+    "push_id": "78921bca-6258-42db-a4e9-37a16757b41e",
+    "expires_at": "2026-12-25T10:00:00-06:00",
+    "scheduled_for": "2026-12-25T09:00:00-06:00"
+  },
+  {
     "id": "120051ec-a97a-3552-a944-dc3ea768a60a",
     "title": "Starting now: Candlelight Service",
     "body": "Thu, Dec 24 at 7:00 PM Houston time · At church",
@@ -151,14 +160,5 @@
     "push_id": "9388e159-f1c2-499b-a73d-0289f7b5e1ec",
     "expires_at": "2026-12-13T14:00:00-06:00",
     "scheduled_for": "2026-12-12T18:00:00-06:00"
-  },
-  {
-    "id": "e69cfee6-0f10-38b9-9849-55b3a34bb946",
-    "title": "In one hour: Friday Fasting Prayer (Zoom)",
-    "body": "10:00 AM Houston time · Join the weekly fasting prayer on Zoom.",
-    "sent_at": "2026-12-09T22:25:47.419946-06:00",
-    "push_id": "ebd8a097-4ac5-43ba-8f6e-f5163be2489b",
-    "expires_at": "2026-12-11T10:00:00-06:00",
-    "scheduled_for": "2026-12-11T09:00:00-06:00"
   }
 ]

@@ -1,5 +1,14 @@
 [
   {
+    "id": "a0ff1b9d-c975-5ca7-9dd7-6d7b9234958f",
+    "title": "Today: Ebenezer AG Sunday Services",
+    "body": "Malayalam Sunday School 9:15 AM; English Worship 10:00 AM; English Sunday School 11:00 AM; Malayalam Worship 11:00 AM; Spanish Service 2:00 PM. All times Houston local.",
+    "sent_at": "2026-12-26T00:18:31.804158-06:00",
+    "push_id": "7ec951e8-4197-400b-a735-20818a978b20",
+    "expires_at": "2026-12-27T14:00:00-06:00",
+    "scheduled_for": "2026-12-27T08:00:00-06:00"
+  },
+  {
     "id": "e84634b0-9629-51e0-ba57-385ab5ff808d",
     "title": "Tomorrow: Ebenezer AG Sunday Services",
     "body": "Malayalam Sunday School 9:15 AM; English Worship 10:00 AM; English Sunday School 11:00 AM; Malayalam Worship 11:00 AM; Spanish Service 2:00 PM. All times Houston local.",
@@ -151,14 +160,5 @@
     "push_id": "c1f5f53a-6341-4c36-83d3-e29f448a97f1",
     "expires_at": "2026-12-14T14:00:00-06:00",
     "scheduled_for": "2026-12-14T13:00:00-06:00"
-  },
-  {
-    "id": "65416d25-0fa0-536d-97b4-0a1815598a58",
-    "title": "Today: Ebenezer AG Sunday Services",
-    "body": "Malayalam Sunday School 9:15 AM; English Worship 10:00 AM; English Sunday School 11:00 AM; Malayalam Worship 11:00 AM; Spanish Service 2:00 PM. All times Houston local.",
-    "sent_at": "2026-12-11T20:47:11.962591-06:00",
-    "push_id": "25227019-7fb5-45c8-8a2d-fba96e98773c",
-    "expires_at": "2026-12-13T14:00:00-06:00",
-    "scheduled_for": "2026-12-13T08:00:00-06:00"
   }
 ]

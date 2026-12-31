@@ -1,5 +1,14 @@
 [
   {
+    "id": "1abff797-b0cf-3ec3-8b7e-79b2e2fc8757",
+    "title": "In one hour: Friday Fasting Prayer (Zoom)",
+    "body": "10:00 AM Houston time · Join the weekly fasting prayer on Zoom.",
+    "sent_at": "2026-12-31T04:02:57.885407-06:00",
+    "push_id": "143ebf07-baee-4e32-a389-0f21fe9e16e9",
+    "expires_at": "2027-01-01T10:00:00-06:00",
+    "scheduled_for": "2027-01-01T09:00:00-06:00"
+  },
+  {
     "id": "38785622-a383-3856-862e-a03be9e0b765",
     "title": "Starting now: Year-End Service",
     "body": "Thu, Dec 31 at 9:30 PM Houston time · At church",
@@ -169,14 +178,5 @@
     "push_id": "81811c7e-dbe5-40ea-b859-3e7e0443f013",
     "expires_at": "2026-12-20T14:00:00-06:00",
     "scheduled_for": "2026-12-19T18:00:00-06:00"
-  },
-  {
-    "id": "da4470c0-2134-3644-b705-c59982055d67",
-    "title": "In one hour: Friday Fasting Prayer (Zoom)",
-    "body": "10:00 AM Houston time · Join the weekly fasting prayer on Zoom.",
-    "sent_at": "2026-12-17T02:19:37.076959-06:00",
-    "push_id": "c2c3717c-c0a7-4080-a633-83e9b120f2e4",
-    "expires_at": "2026-12-18T10:00:00-06:00",
-    "scheduled_for": "2026-12-18T09:00:00-06:00"
   }
 ]

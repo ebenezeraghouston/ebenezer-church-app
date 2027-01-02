@@ -1,5 +1,14 @@
 [
   {
+    "id": "3ad922c1-19d1-36db-b3e9-612507b3f34b",
+    "title": "Tomorrow: 6-Day Fasting Prayer",
+    "body": "Mon, Jan 4 at 10:00 AM Houston time · January 4–9 · Morning 10 AM–12 PM and evening 7–8:30 PM · No regular Monday–Friday meetings · Sign-up sheet to follow",
+    "sent_at": "2027-01-02T01:39:08.038141-06:00",
+    "push_id": "e12f2c87-90ad-463b-a9a6-7bf679ca53a5",
+    "expires_at": "2027-01-04T10:00:00-06:00",
+    "scheduled_for": "2027-01-03T10:00:00-06:00"
+  },
+  {
     "id": "1abff797-b0cf-3ec3-8b7e-79b2e2fc8757",
     "title": "In one hour: Friday Fasting Prayer (Zoom)",
     "body": "10:00 AM Houston time · Join the weekly fasting prayer on Zoom.",
@@ -160,14 +169,5 @@
     "push_id": "497bc5f0-1ff4-4b1b-87e8-25e6ef62383b",
     "expires_at": "2026-12-21T14:00:00-06:00",
     "scheduled_for": "2026-12-21T13:00:00-06:00"
-  },
-  {
-    "id": "4b6629b6-a67e-5ff2-a844-c9b28466a8e4",
-    "title": "Today: Ebenezer AG Sunday Services",
-    "body": "Malayalam Sunday School 9:15 AM; English Worship 10:00 AM; English Sunday School 11:00 AM; Malayalam Worship 11:00 AM; Spanish Service 2:00 PM. All times Houston local.",
-    "sent_at": "2026-12-18T20:38:25.527069-06:00",
-    "push_id": "cdcfbc3b-3d76-4c23-8132-6fea8208df4a",
-    "expires_at": "2026-12-20T14:00:00-06:00",
-    "scheduled_for": "2026-12-20T08:00:00-06:00"
   }
 ]
